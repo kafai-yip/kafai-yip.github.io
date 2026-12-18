@@ -42,8 +42,6 @@ classes: wide
 
 ### Forthcoming
 
-1. [Separable verbs in Cantonese](https://ling.auf.net/lingbuzz/008731). *[The Routledge Handbook of Cantonese Linguistics](https://www.routledge.com/The-Routledge-Handbook-of-Cantonese-Linguistics/Chin-Kataoka-Kwok/p/book/9781032459769).* [with [Tommy Tsz-Ming Lee](https://tszminglee.github.io/)]
-
 1. [A parametric view on exclusive focus particles](https://lingbuzz.net/lingbuzz/009358). *Proceedings of WCCFL-43*.
    
 1. [Diagnosing multidominance by focus association of ‘only’](https://lingbuzz.net/lingbuzz/009304). *Proceedings of WCCFL-43*. [with [Squid Tamar-Mattis](https://campuspress.yale.edu/squidtm/)]
@@ -53,6 +51,8 @@ classes: wide
 ### 2026
 
 1. [Again, finiteness, and split aspect in Chinese languages](https://doi.org/10.1007/s11049-026-09708-5). *Natural Language and Linguistic Theory*. [with [Yuyang Liu](https://yuyliu.github.io/)]
+
+1. [Separable verbs in Cantonese](https://www.taylorfrancis.com/chapters/edit/10.4324/9781003379522-12/separable-verbs-cantonese-tommy-tsz-ming-lee-ka-fai-yip). *[The Routledge Handbook of Cantonese Linguistics](https://www.routledge.com/The-Routledge-Handbook-of-Cantonese-Linguistics/Chin-Kataoka-Kwok/p/book/9781032459769).*, edited by Andy Chin, Shin Kataoka, and Bit-Chee Kwok, 117-139. London: Routledge. [with [Tommy Tsz-Ming Lee](https://tszminglee.github.io/)] [[lingbuzz](https://ling.auf.net/lingbuzz/008731)]
 
 1. [Right dislocation as multidominance, and beyond](https://biecoll.ub.uni-bielefeld.de/index.php/glow/article/view/1262). *Proceedings of GLOW-47*. [[lingbuzz](https://lingbuzz.net/lingbuzz/009305)]
 
