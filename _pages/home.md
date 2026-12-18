@@ -19,10 +19,7 @@ I’m a linguist. I’m interested in the structure of language and how it relat
 
 {% capture notice-text %}
 * My dissertation is "[Doubling Down on Exclusivity: Issues at the Syntax-Semantics Interface](https://kafai-yip.github.io/assets/docs/Yip_Dissertation.pdf)" now online! (also on [lingbuzz](https://lingbuzz.net/lingbuzz/010255))
-* My joint paper with Fulang Chen ["Does the Williams Cycle apply to Mandarin Chinese?](https://journals.linguisticsociety.org/proceedings/index.php/PLSA/article/view/6152)" has been published in *LSA-2026* proceedings.
-* I co-authored a paper "[Pragmatic skill modulates sensitivity to phonetic cues to prominence, especially pitch-based cues](https://doi.org/10.16995/labphon.20170)" with [Jason Bishop](https://jbishop.ws.gc.cuny.edu/), [Mei-Ying Ki](https://kimeiying.ws.gc.cuny.edu/), and [Chen Zhou](https://www.researchgate.net/profile/Chen-Zhou-70), recently published in *Labphon*.
-* Our paper "[Linguistic and social aspects of sibilant palatalization in homeland and heritage Cantonese](https://ling.auf.net/lingbuzz/008415)" is published in *[Proceedings of NACCL-36](https://u.osu.edu/naccl/proceedings/naccl-36/)*! (with [Yanting Li](https://sites.google.com/uci.edu/yantingli/home), [Xiao Dong](https://ealc.indiana.edu/people/dong-xiao.html) & Gareth Junjie Yang)
-* The course materials on Cantonese syntax at [EACL 13th Summer school in Chinese Linguistics](https://www.chineselinguistics.eu/category/next-spring-summer-school/) are available here ([handouts](https://kafai-yip.github.io/assets/docs/EACL_Stuttgart_CantoneseSyntax.pdf); [readings](https://drive.google.com/drive/folders/1rcGYXag4CVsoLpCPdXnVv661gjQabsje?usp=sharing)).  
+* My joint chapter with [Tommy Tsz-Ming Lee](https://tszminglee.github.io/), "[Separable verbs in Cantonese](https://www.taylorfrancis.com/chapters/edit/10.4324/9781003379522-12/separable-verbs-cantonese-tommy-tsz-ming-lee-ka-fai-yip)", is published in [*The Routledge Handbook of Cantonese Linguistics*](https://www.routledge.com/The-Routledge-Handbook-of-Cantonese-Linguistics/Chin-Kataoka-Kwok/p/book/9781032459769?gad_source=1&gad_campaignid=22847669422&gbraid=0AAAAACwvVopOnwnuKk0QtpVsfxgUARL-7&gclid=Cj0KCQiArY7ZBhDqARIsAOXx0o1BxNRN16tOmc8PdGiieBRKxfN4jts7bNfQgwfEnJnctjx-tv5bwSEaAnHxEALw_wcB)!  
 {% endcapture %}
 
 <div class="notice--info">
@@ -32,19 +29,22 @@ I’m a linguist. I’m interested in the structure of language and how it relat
 
 ## Upcoming presentations
 
-2026, Sep 29. What can focus association tell us about the syntax of silence? Invited [Linguistics Research Seminar](https://www.tcd.ie/slscs/research/research-seminars/linguistics-research-seminars/) talk, TCD. [[handout](https://kafai-yip.github.io/assets/docs/RNR-only_TCD_handout.pdf)]
+2026, Dec 18-19. Syntactic variation between Vietnam and Hong Kong Cantonese. [Yue-30](https://www.cuhk.edu.hk/ics/clrc/yue30/), CUHK. [with My Thi Ha]
 
-2026, Oct 7. Parametric variations in discontinuous predicates in Sinitic languages. Invited ChiLL talk, Leiden University. [joint work with [Tommy Tsz-Ming Lee](https://tszminglee.github.io/)]
+2027, Mar 3-5. Numerical scales and exclusives. Workshop "Theoretical and Empirical Approaches to Scalarity" at [DGfS 2027](https://indico.rz.uni-jena.de/event/404/), Jena.
 
-2026, Oct 16-18. Syntax below words: verbal suffixation in Chinese. [NELS-57](https://nels57.commons.gc.cuny.edu/), CUNY. [with [Tommy Tsz-Ming Lee](https://tszminglee.github.io/)] [[handout](https://kafai-yip.github.io/assets/docs/suffixation_NELS-57_handout.pdf)]
-
-2026, Nov 4. Parametric variations in discontinuous predicates in Sinitic languages. [Invited talk at UCD Linguistics](https://www.ucd.ie/slcl/newsandevents/20262027/linguisticsresearchseminartalk/). [joint work with [Tommy Tsz-Ming Lee](https://tszminglee.github.io/)]
+## Recent presentations
 
 2026, Nov 20-21. Resumption in Yorùbá as partial Copy Deletion. Workshop "Current issues in Syntax, Semantics, and Pragmatics" at [ÖLT 2026](https://oelt2026.wixsite.com/oelt2026). [with [
 Bode Adedeji](https://bodeadedeji.github.io/)] [[handout](https://kafai-yip.github.io/assets/docs/OLT-2026_resumption_handout.pdf)] 
 
+2026, Nov 4. Parametric variations in discontinuous predicates in Sinitic languages. [Invited talk at UCD Linguistics](https://www.ucd.ie/slcl/newsandevents/20262027/linguisticsresearchseminartalk/). [joint work with [Tommy Tsz-Ming Lee](https://tszminglee.github.io/)]
 
-## Recent presentations
+2026, Oct 16-18. Syntax below words: verbal suffixation in Chinese. [NELS-57](https://nels57.commons.gc.cuny.edu/), CUNY. [with [Tommy Tsz-Ming Lee](https://tszminglee.github.io/)] [[handout](https://kafai-yip.github.io/assets/docs/suffixation_NELS-57_handout.pdf)]
+
+2026, Oct 7. Parametric variations in discontinuous predicates in Sinitic languages. Invited ChiLL talk, Leiden University. [joint work with [Tommy Tsz-Ming Lee](https://tszminglee.github.io/)]
+
+2026, Sep 29. What can focus association tell us about the syntax of silence? Invited [Linguistics Research Seminar](https://www.tcd.ie/slscs/research/research-seminars/linguistics-research-seminars/) talk, TCD. [[handout](https://kafai-yip.github.io/assets/docs/RNR-only_TCD_handout.pdf)]
 
 2026, Sep 21. What can focus association tell us about the syntax of silence? Invited talk at [Potsdam Morpho-Syntax Lab](https://sites.google.com/view/potsdam-msl/home?authuser=0).
 
